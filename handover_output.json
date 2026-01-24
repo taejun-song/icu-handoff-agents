@@ -1,0 +1,66 @@
+{
+  "final_handover": "# 환자 인수인계 요약\n\n## 1. 환자상태\n\n### 1.1 진단\n- **Rt BG ICH (뇌출혈)** [신뢰도: 90%]\n  - 근거: 2024-09-10 Brain CT에서 확인됨\n  - About 30cc, MLS (-)\n\n### 1.2 수술/시술\n- Navigation-guided aspiration 시행 (2024-09-13)\n- POD #7 경과 중\n\n## 2. 안전\n\n### 2.1 주의사항\n- BP control 필요\n- 의식 상태 모니터링 (GCS E4V5M6)\n\n## 3. 약물\n- 현재 약물 목록 확인 필요\n\n---\n*생성일시: 2026-01-10 01:38*\n*Mock LLM으로 생성됨 - 실제 LLM 사용 시 더 정확한 결과*",
+  "doctor_output": {
+    "deliberation": "환자 기록을 검토한 결과, Rt BG ICH 진단 확인하였습니다.",
+    "decision": {
+      "items": [
+        {
+          "category": "진단",
+          "content": "Rt BG ICH (뇌출혈)",
+          "evidence": [
+            {
+              "datetime": "2024-09-10",
+              "section": "Present Illness",
+              "snippet": "Rt BG ICH, about 30cc"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "nurse_output": {
+    "deliberation": "해당 기록 없음",
+    "decision": {
+      "items": []
+    }
+  },
+  "pharmacist_output": {
+    "deliberation": "해당 기록 없음",
+    "decision": {
+      "items": []
+    }
+  },
+  "synthesized_output": {
+    "deliberation": "간호 기록 검토 결과, 환자 상태를 확인하였습니다.",
+    "decision": {
+      "items": [
+        {
+          "category": "간호상태",
+          "content": "활력징후 안정",
+          "evidence": [
+            {
+              "datetime": "2024-09-10",
+              "section": "간호",
+              "snippet": "V/S stable"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "validated_output": {
+    "deliberation": "에이전트 출력을 통합하였습니다.",
+    "decision": {
+      "synthesized_items": [
+        {
+          "level1": "환자상태",
+          "level2": "진단",
+          "level3": "주진단",
+          "content": "Rt BG ICH (뇌출혈)",
+          "source_agent": "doctor"
+        }
+      ]
+    }
+  },
+  "errors": []
+}
